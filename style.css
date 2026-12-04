@@ -1,0 +1,96 @@
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1f2933;
+  outline-offset: 3px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4px 4px;
+}
+
+h1 {
+  color: #54245F;
+  font-family: system-ui, sans-serif;
+  font-weight: 900;
+  font-size: 32px;
+}
+
+.tagline {
+  font-size: 24px;
+  padding-bottom: 4px;
+  border-bottom: #54245F solid 4px;
+}
+
+body {
+  color: #34343B;
+  font-family: Cambria, Georgia, serif;
+  font-weight: 300;
+  font-size: 20px;
+  padding: 16px;
+  margin: 16px;
+}
+
+section {
+  background-color: #F5F2EB;
+  margin-bottom: 50px;
+  box-shadow: 1px 4px 8px #34343B;
+  padding: 2px 16px 16px;
+  border-radius: 8px;
+}
+
+h2 {
+  font-family: system-ui, sans-serif;
+  color: #54245F;
+  font-size: 24px;
+  padding-bottom: 4px;
+}
+
+h3 {
+  color: #54245F;
+}
+
+a {
+  color: #54245F;
+  font-weight: 600;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0px;
+  list-style: none;
+}
+
+#skills-button {
+  border-radius: 8px;
+  border: 1px solid #34343B;
+}
+
+.skills li {
+  padding: 10px 16px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.skills[hidden] {
+  display: none;
+}
+
+footer p {
+  color: #54245F;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
