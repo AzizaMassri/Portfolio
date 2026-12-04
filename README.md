@@ -8,6 +8,10 @@ I'm now building on that experience by writing, testing, and debugging my own co
 
 ------------------------------------------------------------------------
 
+## 🌐 Check out my [Portfolio](https://azizamassri.github.io/Portfolio/)
+
+------------------------------------------------------------------------
+
 ## 🛠️ The Projects
 
 ### 📝 [The League of Extraordinary Pinkies](https://github.com/AzizaMassri/league-of-extraordinary-pinkies) — Python Membership Management System (In Development)
